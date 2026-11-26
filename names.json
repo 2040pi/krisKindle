@@ -1,0 +1,16 @@
+{
+    "Keith": ["Fiona", "Gavan"],
+    "Fiona": ["Keith", "Ciaran"],
+
+    "Gillie": ["Brian", "Keith", "Fiona", "Gavan", "Julie", "Roisin", "Eoghan", "Trishie"],
+    "Brian": ["Gillie", "Roisin"],
+
+    "Gavan": ["Julie", "Fiona"],
+    "Julie": ["Gavan", "Gillie"],
+
+    "Roisin": ["Eoghan", "Ciaran", "Brian"],
+    "Eoghan": ["Roisin", "Ciaran", "Julie"],
+    "Ciaran": ["Roisin", "Ciaran", "Trishie"],
+
+    "Trishie": ["Keith"]
+}
